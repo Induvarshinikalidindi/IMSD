@@ -1,0 +1,35 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pseudo-Element Selectors Example</title>
+<style>
+/* ::First-Letter - style the first letter of a paragraph */
+p::first-letter {
+font-size: 200%;
+font-weight: bold;
+color: darkred;
+}
+/* ::first-line - style the first linr of a paragrapgh */
+p::first-line {
+font-style: italic;
+color: green;
+}
+/* ::before -insert content before an element */
+h2::before{
+content:"star";
+color:orange;
+}
+/* ::selection-style selected text */
+::selection{
+bachground-color:yellow;
+color:black;
+}
+</style>
+</head>
+<body>
+<h1>Pesudo-Element selectors demo</h1>
+<h2>css magic</h2>
+<p> usseof pesudo-element</p>
+</body>
+</html>
